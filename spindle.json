@@ -1,0 +1,25 @@
+{
+  "identifier": "local_mods",
+  "name": "Local Mods",
+  "version": "0.14.0",
+  "author": "PinkThor",
+  "github": "",
+  "homepage": "",
+  "description": "Status and reapply dashboard for locally patched Lumiverse mods, plus a read-only lorebook management workspace, greeting guidance from the composer, a silent OpenKodo line editor for finished replies, and local sidebar UI tweaks. Also offers an apply/deactivate core patch that defers heavy extension frontends at boot.",
+  "permissions": [
+    "presets",
+    "generation",
+    "chats",
+    "chat_mutation",
+    "ui_panels",
+    "interceptor",
+    "native_execution"
+  ],
+  "native_runners": {
+    "defer_frontends": "dist/defer-frontends-runner.js",
+    "schedule_map_sync": "dist/schedule-map-sync-runner.js"
+  },
+  "entry_backend": "dist/backend.js",
+  "minimum_lumiverse_version": "1.3.0",
+  "entry_frontend": "dist/frontend.js"
+}
